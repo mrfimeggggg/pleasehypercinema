@@ -1,0 +1,63 @@
+[build]
+  command = "npm install"
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["data/**"]
+
+# Keep the original backend paths intact when forwarding requests to the function.
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/stream/*"
+  to = "/.netlify/functions/api/stream/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/img/*"
+  to = "/.netlify/functions/api/img/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/download/*"
+  to = "/.netlify/functions/api/download/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/dl/*"
+  to = "/.netlify/functions/api/dl/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/search"
+  to = "/.netlify/functions/api/search"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/dashboard"
+  to = "/.netlify/functions/api/dashboard"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/api/health"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/healthz"
+  to = "/.netlify/functions/api/healthz"
+  status = 200
+  force = true

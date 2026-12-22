@@ -1,0 +1,10 @@
+{
+  "ffce4121-36f3-482c-9060-1d69c8dbf690": {
+    "id": "ffce4121-36f3-482c-9060-1d69c8dbf690",
+    "actor": "admin@test.local",
+    "action": "LOGIN",
+    "target": "admin",
+    "details": "Successful administrator login",
+    "at": 1797763577946
+  }
+}

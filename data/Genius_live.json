@@ -1,0 +1,643 @@
+{
+  "data": [
+    {
+      "id": 2,
+      "slug": "fifa-plus",
+      "name": "FIFA+",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/C5Mh1bBb/1781203368-channels4-profile-jpg.jpg",
+      "status": "online",
+      "sort_order": 1,
+      "last_checked": "2026-12-21T18:19:50.104725Z",
+      "stream_url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8",
+      "stream_urls": [
+        "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "bukedde-1",
+      "name": "Bukedde 1",
+      "tagline": "y\u2019Omuntu wa bulijjo",
+      "logo_url": "https://i.ibb.co/ch5m1TCz/1765357404-Screenshot-From-2025-12-10-12-02-26-png.png",
+      "status": "online",
+      "sort_order": 2,
+      "last_checked": "2026-12-21T18:19:52.455161Z",
+      "stream_url": "https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8",
+      "stream_urls": [
+        "https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8",
+        "https://stream.hydeinnovations.com/bukedde1flussonic/tracks-v1a1/index.m3u8"
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "ntv-uganda",
+      "name": "NTV Uganda",
+      "tagline": "Turning on your world",
+      "logo_url": "https://i.ibb.co/jkR3JM34/1786818831-ntv-uganda-jpg.jpg",
+      "status": "online",
+      "sort_order": 3,
+      "last_checked": "2026-12-21T18:20:00.62843Z",
+      "stream_url": "https://ams-2629.antmedia.cloud/LiveApp/streams/abul2026_360p800kbps.m3u8",
+      "stream_urls": [
+        "https://ams-2629.antmedia.cloud/LiveApp/streams/abul2026_360p800kbps.m3u8",
+        "https://ams-2629.antmedia.cloud/LiveApp/streams/abul2026_adaptive.m3u8"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "bukedde-2",
+      "name": "Bukedde 2",
+      "tagline": "Ttivvi yo Enganzi",
+      "logo_url": "https://i.ibb.co/pJVvPHJ/esteem-2024-09-20-20h38m58s721.jpg",
+      "status": "online",
+      "sort_order": 4,
+      "last_checked": "2026-12-21T18:20:01.984661Z",
+      "stream_url": "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+      "stream_urls": [
+        "https://stream.hydeinnovations.com/bukedde2flussonic/index.m3u8",
+        "https://stream.hydeinnovations.com/bukedde2flussonic/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "cbs-news-24-7",
+      "name": "CBS News 24/7",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/JWc51Xg2/1780931832-CBSNews247-Channel-1080x1080-Hero-Square-map5q9ad-png.png",
+      "status": "online",
+      "sort_order": 5,
+      "last_checked": "2026-12-21T18:20:09.91095Z",
+      "stream_url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8",
+      "stream_urls": [
+        "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "tv-west",
+      "name": "TV West",
+      "tagline": "Nehinda",
+      "logo_url": "https://i.ibb.co/qw0TQMm/1770065919-465843940-28141836362070275-4424501603938936260-n-jpg.jpg",
+      "status": "online",
+      "sort_order": 6,
+      "last_checked": "2026-12-21T18:20:11.450297Z",
+      "stream_url": "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
+      "stream_urls": [
+        "https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8",
+        "https://stream.hydeinnovations.com/tvwest-flussonic/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "galaxy-tv",
+      "name": "Galaxy TV",
+      "tagline": "Jikonkone",
+      "logo_url": "https://i.ibb.co/398MBntF/1765357251-Screenshot-From-2025-12-10-11-59-53-png.png",
+      "status": "online",
+      "sort_order": 7,
+      "last_checked": "2026-12-21T18:20:16.302962Z",
+      "stream_url": "https://livestream.galaxytv.ug/jikonkone/playlist.m3u8",
+      "stream_urls": [
+        "https://livestream.galaxytv.ug/jikonkone/playlist.m3u8",
+        "https://livestream.galaxytv.ug/jikonkone/chunklist_w1662579560.m3u8"
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "ebs-cinema",
+      "name": "EBS Cinema",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/G3vL63Yr/1770844803-image-2020-10-19-143300-png.png",
+      "status": "online",
+      "sort_order": 8,
+      "last_checked": "2026-12-21T18:20:53.876343Z",
+      "stream_url": "https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8",
+      "stream_urls": [
+        "https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "ewtn",
+      "name": "EWTN",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/xqXwWYV5/1770843040-ewtn-jpg.jpg",
+      "status": "online",
+      "sort_order": 11,
+      "last_checked": "2026-12-21T18:20:18.693766Z",
+      "stream_url": "https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8",
+      "stream_urls": [
+        "https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "wan-luo-tv",
+      "name": "Wan Luo TV",
+      "tagline": "Now Showing",
+      "logo_url": "https://i.ibb.co/86QCHF6/Www-unseen-ug-2023-05-06-11h52m27s221.jpg",
+      "status": "online",
+      "sort_order": 12,
+      "last_checked": "2026-12-21T18:20:20.428116Z",
+      "stream_url": "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+      "stream_urls": [
+        "https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8",
+        "https://stream.hydeinnovations.com/luotv-flussonic/tracks-v1a1/mono.m3u8"
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "citizen-tv",
+      "name": "Citizen TV",
+      "tagline": "Now Showing",
+      "logo_url": "https://wildlifedirect.org/wp-content/uploads/2020/03/Citizen-TV-Logos.jpg",
+      "status": "online",
+      "sort_order": 13,
+      "last_checked": "2026-12-21T18:20:21.637903Z",
+      "stream_url": "https://live-onesignal.royalmedia.co.ke/live/jgB35emfPsiW5aFjKJjbjg.m3u8",
+      "stream_urls": [
+        "https://live-onesignal.royalmedia.co.ke/live/jgB35emfPsiW5aFjKJjbjg.m3u8"
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "fort-tv",
+      "name": "Fort TV",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/fdft9QfW/1770842538-channels4-profile-1-jpg.jpg",
+      "status": "online",
+      "sort_order": 14,
+      "last_checked": "2026-12-21T18:20:28.152118Z",
+      "stream_url": "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8",
+      "stream_urls": [
+        "https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8"
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "eternal-life-tv-uganda",
+      "name": "Eternal Life Tv Uganda",
+      "tagline": "Mutundwe Christian Fellowship",
+      "logo_url": "https://i.ibb.co/s5Gvv3K/www-unseen-ug-DDaac-Hc.jpg",
+      "status": "online",
+      "sort_order": 15,
+      "last_checked": "2026-12-21T18:20:34.492921Z",
+      "stream_url": "https://live-tv.mfc-streaming-service.online/hls/orion_west.m3u8",
+      "stream_urls": [
+        "https://live-tv.mfc-streaming-service.online/hls/orion_west.m3u8"
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "dw",
+      "name": "DW",
+      "tagline": "Now On Tulabe",
+      "logo_url": "https://static.dw.com/image/69105246_605.jpg",
+      "status": "online",
+      "sort_order": 16,
+      "last_checked": "2026-12-21T18:20:35.555714Z",
+      "stream_url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8",
+      "stream_urls": [
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream04/streamPlaylist.m3u8",
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream01/streamPlaylist.m3u8"
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "kbs-tv-uganda",
+      "name": "KBS TV Uganda",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/6Jy7HQkX/1790549649-kbs-logo-png.png",
+      "status": "online",
+      "sort_order": 17,
+      "last_checked": "2026-12-21T18:19:53.91014Z",
+      "stream_url": "https://kbstv.co.ug/live/abr/master.m3u8",
+      "stream_urls": [
+        "https://kbstv.co.ug/live/abr/master.m3u8",
+        "https://www.kbstv.co.ug/live/abr/master.m3u8",
+        "https://kbstv.co.ug/live/abr/720p/index.m3u8"
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "ramogi-tv",
+      "name": "Ramogi Tv",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/QFBt5ZSY/1780933823-ramogitv-jpg.jpg",
+      "status": "online",
+      "sort_order": 18,
+      "last_checked": "2026-12-21T18:20:36.208332Z",
+      "stream_url": "https://live-onesignal.royalmedia.co.ke/live/-gEXRHc6nSl5aFegh5MrOg.m3u8",
+      "stream_urls": [
+        "https://live-onesignal.royalmedia.co.ke/live/-gEXRHc6nSl5aFegh5MrOg.m3u8"
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "ebs-tv-ethopia",
+      "name": "EBS TV Ethopia",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/4RBQgdr8/1770844742-images-2-jpeg.jpg",
+      "status": "online",
+      "sort_order": 19,
+      "last_checked": "2026-12-21T18:20:41.419424Z",
+      "stream_url": "https://rpn.bozztv.com/ebstv/ebstv/index.m3u8",
+      "stream_urls": [
+        "https://rpn.bozztv.com/ebstv/ebstv/index.m3u8"
+      ]
+    },
+    {
+      "id": 21,
+      "slug": "god-tv",
+      "name": "GOD TV",
+      "tagline": "Be Part of the GOD TV Communit",
+      "logo_url": "https://i.ibb.co/9wgTGNf/gotv-spotlight.png",
+      "status": "online",
+      "sort_order": 20,
+      "last_checked": "2026-12-21T18:20:48.095211Z",
+      "stream_url": "https://ott.god.tv/live/us/master.m3u8",
+      "stream_urls": [
+        "https://ott.god.tv/live/us/master.m3u8"
+      ]
+    },
+    {
+      "id": 23,
+      "slug": "sudan-tv",
+      "name": "Sudan Tv",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/LzKZYwfX/1770843848-png-clipart-sudan-tv-television-channel-broadcasting-broadcasting-miscellaneous-televisio.webp",
+      "status": "online",
+      "sort_order": 22,
+      "last_checked": "2026-12-21T18:20:44.802985Z",
+      "stream_url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
+      "stream_urls": [
+        "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8"
+      ]
+    },
+    {
+      "id": 24,
+      "slug": "fox-news",
+      "name": "Fox News",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/hFfpfB83/1780931636-51-Du-C9sj-Nm-L-h1-png.png",
+      "status": "online",
+      "sort_order": 23,
+      "last_checked": "2026-12-21T18:20:52.738664Z",
+      "stream_url": "https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8",
+      "stream_urls": [
+        "https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8"
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "ebs-musika",
+      "name": "EBS Musika",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/7xtYhVXd/1770844917-Ebs-music-logo-jpg.jpg",
+      "status": "online",
+      "sort_order": 24,
+      "last_checked": "2026-12-21T18:20:51.587281Z",
+      "stream_url": "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8",
+      "stream_urls": [
+        "https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8"
+      ]
+    },
+    {
+      "id": 26,
+      "slug": "gcmx-tv",
+      "name": "GCMX TV",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/qMszc8Z5/1770843610-gcmxwebsitelogo-png.png",
+      "status": "online",
+      "sort_order": 25,
+      "last_checked": "2026-12-21T18:20:54.227521Z",
+      "stream_url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8",
+      "stream_urls": [
+        "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "iran-international",
+      "name": "Iran International",
+      "tagline": "",
+      "logo_url": "https://i.ibb.co/mCwpmwY9/1780933303-iran-international-tv-jpg.jpg",
+      "status": "online",
+      "sort_order": 26,
+      "last_checked": "2026-12-21T18:20:48.700568Z",
+      "stream_url": "https://live.playstop.me/1816184091/index.m3u8",
+      "stream_urls": [
+        "https://live.playstop.me/1816184091/index.m3u8"
+      ]
+    },
+    {
+      "id": 30,
+      "slug": "red-bull-tv",
+      "name": "Red Bull TV",
+      "tagline": "Fuel your spirit",
+      "logo_url": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
+      "status": "online",
+      "sort_order": 27,
+      "last_checked": "2026-12-21T18:20:49.08939Z",
+      "stream_url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
+      "stream_urls": [
+        "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 31,
+      "slug": "top-barca",
+      "name": "TOP Barca",
+      "tagline": "FC Barcelona official channel",
+      "logo_url": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg",
+      "status": "online",
+      "sort_order": 28,
+      "last_checked": "2026-12-21T18:20:49.605853Z",
+      "stream_url": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+      "stream_urls": [
+        "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 33,
+      "slug": "world-of-freesports",
+      "name": "World of Freesports",
+      "tagline": "Free sports, all day",
+      "logo_url": "https://i.imgur.com/lta5Mog.png",
+      "status": "online",
+      "sort_order": 30,
+      "last_checked": "2026-12-21T18:20:48.699989Z",
+      "stream_url": "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8",
+      "stream_urls": [
+        "https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 34,
+      "slug": "alpha-digital",
+      "name": "Alpha Digital",
+      "tagline": "",
+      "logo_url": "https://i.imgur.com/sLt242H.png",
+      "status": "online",
+      "sort_order": 31,
+      "last_checked": "2026-12-21T18:20:53.426552Z",
+      "stream_url": "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "stream_urls": [
+        "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8"
+      ]
+    },
+    {
+      "id": 35,
+      "slug": "btv-uganda",
+      "name": "BTV Uganda",
+      "tagline": "",
+      "logo_url": "https://i.imgur.com/rcHZ1al.png",
+      "status": "online",
+      "sort_order": 32,
+      "last_checked": "2026-12-21T18:20:51.984858Z",
+      "stream_url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+      "stream_urls": [
+        "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8"
+      ]
+    },
+    {
+      "id": 37,
+      "slug": "tayari-west-tv",
+      "name": "Tayari West TV",
+      "tagline": "",
+      "logo_url": "https://i.imgur.com/tbnOtUZ.jpeg",
+      "status": "online",
+      "sort_order": 34,
+      "last_checked": "2026-12-21T18:20:49.10139Z",
+      "stream_url": "https://stream.hydeinnovations.com/tarari-west/index.m3u8",
+      "stream_urls": [
+        "https://stream.hydeinnovations.com/tarari-west/index.m3u8"
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "bbs-tv",
+      "name": "BBS TV",
+      "tagline": "Buganda Broadcasting Services",
+      "logo_url": "https://bbstv.ug/assets/img/brand/logo.png",
+      "status": "online",
+      "sort_order": 35,
+      "last_checked": "2026-12-21T18:20:52.441072Z",
+      "stream_url": "https://tulabe-api.tulabefilm.com/api/live/tv/relay?u=aHR0cHM6Ly9iYnN0di51Zy9obHMvY2gwMS9pbmRleC5tM3U4&exp=1797891789&sig=c0d776fd18bc798a5c433b4db9da03de9004dd31751e0eb785090ffecea5a384",
+      "stream_urls": [
+        "https://tulabe-api.tulabefilm.com/api/live/tv/relay?u=aHR0cHM6Ly9iYnN0di51Zy9obHMvY2gwMS9pbmRleC5tM3U4&exp=1797891789&sig=c0d776fd18bc798a5c433b4db9da03de9004dd31751e0eb785090ffecea5a384"
+      ]
+    },
+    {
+      "id": 38,
+      "slug": "bein-sports-xtra",
+      "name": "beIN SPORTS XTRA",
+      "tagline": "Free beIN sports channel",
+      "logo_url": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+      "status": "online",
+      "sort_order": 35,
+      "last_checked": "2026-12-21T18:20:53.519803Z",
+      "stream_url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
+      "stream_urls": [
+        "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 41,
+      "slug": "super-simple-songs",
+      "name": "Super Simple Songs",
+      "tagline": "Kids songs & learning",
+      "logo_url": "https://i.imgur.com/3k4F7O9.png",
+      "status": "online",
+      "sort_order": 38,
+      "last_checked": "2026-12-21T18:20:50.166029Z",
+      "stream_url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8",
+      "stream_urls": [
+        "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 42,
+      "slug": "3abn-kids",
+      "name": "3ABN Kids",
+      "tagline": "Positive kids' TV",
+      "logo_url": "https://i.imgur.com/z3npqO1.png",
+      "status": "online",
+      "sort_order": 39,
+      "last_checked": "2026-12-21T18:20:51.661026Z",
+      "stream_url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8",
+      "stream_urls": [
+        "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 43,
+      "slug": "epic-kids-digital",
+      "name": "Epic Kids Digital",
+      "tagline": "Kids entertainment",
+      "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png",
+      "status": "online",
+      "sort_order": 40,
+      "last_checked": "2026-12-21T18:20:51.048696Z",
+      "stream_url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+      "stream_urls": [
+        "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8"
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "abc-news-australia",
+      "name": "ABC News (Australia)",
+      "tagline": "Australia's public broadcaster",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/ABC%20(USA).jpg",
+      "status": "online",
+      "sort_order": 42,
+      "last_checked": "2026-12-21T18:20:54.451074Z",
+      "stream_url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8",
+      "stream_urls": [
+        "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8"
+      ]
+    },
+    {
+      "id": 46,
+      "slug": "bbc-news",
+      "name": "BBC News",
+      "tagline": "",
+      "logo_url": "https://ugaflix.com/upload/images/bbc_news_logo.jpg",
+      "status": "online",
+      "sort_order": 43,
+      "last_checked": "2026-12-21T18:20:48.45027Z",
+      "stream_url": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv10/b=1604032/main.m3u8",
+      "stream_urls": [
+        "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv10/b=1604032/main.m3u8"
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "cnn-international",
+      "name": "CNN International",
+      "tagline": "",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/CNN%20International.jpg",
+      "status": "online",
+      "sort_order": 44,
+      "last_checked": "2026-12-21T18:20:51.016841Z",
+      "stream_url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/acfcb44c-dfe3-47c6-95e3-ff2a24e7da47/0.m3u8",
+      "stream_urls": [
+        "https://d3bp6dwmpbdajl.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/acfcb44c-dfe3-47c6-95e3-ff2a24e7da47/0.m3u8"
+      ]
+    },
+    {
+      "id": 48,
+      "slug": "bloomberg-tv",
+      "name": "Bloomberg Television",
+      "tagline": "Markets & business news",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/Bloomberg%20(USA).jpg",
+      "status": "online",
+      "sort_order": 45,
+      "last_checked": "2026-12-21T18:20:48.513643Z",
+      "stream_url": "https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-03-0Yn1cQZHOtP_live.m3u8",
+      "stream_urls": [
+        "https://liveprodusphoenixeast.global.ssl.fastly.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-03-0Yn1cQZHOtP_live.m3u8"
+      ]
+    },
+    {
+      "id": 49,
+      "slug": "sky-sports-uk",
+      "name": "Sky Sports",
+      "tagline": "Live sport from the UK",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/Sky%20Sports%20(United%20Kingdom).jpg",
+      "status": "online",
+      "sort_order": 46,
+      "last_checked": "2026-12-21T18:20:49.100473Z",
+      "stream_url": "https://af7a8b4e.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/a050e3ee-5299-4120-8f4c-618cb2d31858/2.m3u8",
+      "stream_urls": [
+        "https://af7a8b4e.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/a050e3ee-5299-4120-8f4c-618cb2d31858/2.m3u8"
+      ]
+    },
+    {
+      "id": 50,
+      "slug": "miami-tv-dj",
+      "name": "Miami TV DJ",
+      "tagline": "Electronic music",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/Miami%20TV%20Autoshow%20(USA).jpg",
+      "status": "online",
+      "sort_order": 47,
+      "last_checked": "2026-12-21T18:20:49.129321Z",
+      "stream_url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/chunklist.m3u8",
+      "stream_urls": [
+        "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/chunklist.m3u8"
+      ]
+    },
+    {
+      "id": 51,
+      "slug": "kronehit-tv",
+      "name": "kronehit tv",
+      "tagline": "Austrian music television",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/kronehit%20tv.jpg",
+      "status": "online",
+      "sort_order": 48,
+      "last_checked": "2026-12-21T18:20:49.786751Z",
+      "stream_url": "https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8",
+      "stream_urls": [
+        "https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8"
+      ]
+    },
+    {
+      "id": 52,
+      "slug": "activa-tv",
+      "name": "Activa TV",
+      "tagline": "",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/ActivaTV.jpg",
+      "status": "online",
+      "sort_order": 49,
+      "last_checked": "2026-12-21T18:20:56.6802Z",
+      "stream_url": "https://streamtv.mediasector.es/hls/activatv/1_2/index.m3u8",
+      "stream_urls": [
+        "https://streamtv.mediasector.es/hls/activatv/1_2/index.m3u8"
+      ]
+    },
+    {
+      "id": 53,
+      "slug": "wsjn-cd",
+      "name": "WSJN-CD",
+      "tagline": "",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/WSJN-CD%20(USA).jpg",
+      "status": "online",
+      "sort_order": 50,
+      "last_checked": "2026-12-21T18:20:54.604303Z",
+      "stream_url": "https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/chunklist.m3u8",
+      "stream_urls": [
+        "https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/chunklist.m3u8"
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "cornerstone-tv",
+      "name": "Cornerstone TV",
+      "tagline": "Christian television",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/Cornerstone%20(USA).jpg",
+      "status": "online",
+      "sort_order": 51,
+      "last_checked": "2026-12-21T18:20:56.436635Z",
+      "stream_url": "https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/chunklist.m3u8",
+      "stream_urls": [
+        "https://2-fss-2.streamhoster.com/pl_138/200226-1359204-1/chunklist.m3u8"
+      ]
+    },
+    {
+      "id": 56,
+      "slug": "game-time",
+      "name": "Game Time",
+      "tagline": "",
+      "logo_url": "https://ugaflix.com/upload/TV%20Images/Football%20(Russia).jpg",
+      "status": "online",
+      "sort_order": 53,
+      "last_checked": "2026-12-21T18:20:44.025292Z",
+      "stream_url": "https://tulabe-api.tulabefilm.com/api/live/tv/relay?u=aHR0cHM6Ly9yaWdodHNib29zdGVybHRkLXNjbC0xLWV1LnJha3V0ZW4ud3VybC50di8yMDAwLm0zdTg&exp=1797891796&sig=5e7f442277499eb4233c5642472b48dfab6a6de70fbbcb701dae8875d81147f6",
+      "stream_urls": [
+        "https://tulabe-api.tulabefilm.com/api/live/tv/relay?u=aHR0cHM6Ly9yaWdodHNib29zdGVybHRkLXNjbC0xLWV1LnJha3V0ZW4ud3VybC50di8yMDAwLm0zdTg&exp=1797891796&sig=5e7f442277499eb4233c5642472b48dfab6a6de70fbbcb701dae8875d81147f6"
+      ]
+    }
+  ]
+}

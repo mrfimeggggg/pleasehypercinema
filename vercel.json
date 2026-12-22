@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "buildCommand": "npm install",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 60,
+      "includeFiles": [
+        "data/licensed-movie-catalog.json"
+      ]
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index?__original_path=/api/:path*"
+    },
+    {
+      "source": "/stream/:path*",
+      "destination": "/api/index?__original_path=/stream/:path*"
+    },
+    {
+      "source": "/img/:path*",
+      "destination": "/api/index?__original_path=/img/:path*"
+    },
+    {
+      "source": "/download/:path*",
+      "destination": "/api/index?__original_path=/download/:path*"
+    },
+    {
+      "source": "/dl/:path*",
+      "destination": "/api/index?__original_path=/dl/:path*"
+    },
+    {
+      "source": "/search",
+      "destination": "/api/index?__original_path=/search"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/api/index?__original_path=/dashboard"
+    },
+    {
+      "source": "/health",
+      "destination": "/api/index?__original_path=/health"
+    },
+    {
+      "source": "/healthz",
+      "destination": "/api/index?__original_path=/healthz"
+    }
+  ]
+}
